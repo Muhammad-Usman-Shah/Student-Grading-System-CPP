@@ -1,75 +1,28 @@
+# Student grades in C++
 
-# Student Grading System Using C++
+I wrote this menu program to practise storing courses, students and marks in C++ vectors. Each course has its own set of assessments. The program totals a student's marks within each course and divides by the total marks available in that course.
 
-**Computer Programming Course Project**  
-Department of Electrical Engineering  
-Namal University, Mianwali, Pakistan
+[Source](student_grading_system.cpp) · [Report](Student_Grading_System_Report.pdf) · [Original results](Student_Grading_System_Results.pdf)
 
-## Project Overview
-
-This project is a menu-driven student grading system developed in C++.
-
-The program manages students, courses, and marks through a command-line interface. Users can add or remove students and courses, enter marks, and calculate overall grades.
-
-The program uses two classes, `Student` and `Course`, and stores records in vectors.
-
-## Main Features
-
-1. Add students and enter their marks.
-2. Remove students using their IDs.
-3. Add courses with maximum marks and student records.
-4. Remove courses by name.
-5. Calculate overall student grades as percentages.
-
-## Grade Calculation
-
-The overall grade is calculated using:
-
-Overall Grade (%) = (Total Obtained Marks / Total Maximum Marks) × 100
-
-The program adds the marks obtained by each student across courses and divides them by the total possible marks.
-
-## Programming Concepts
-
-- C++ programming
-- Object-oriented programming
-- Classes and objects
-- Vectors
-- Conditional statements
-- Loops and menu-driven operations
-
-## Project Files
-
-- [C++ Source Code](student_grading_system.cpp)
-- [Project Report](Student_Grading_System_Report.pdf)
-- [Project Results](Student_Grading_System_Results.pdf)
-
-## How to Run
-
-A C++ compiler such as g++ is required.
-
-### Compile
+## Build and run
 
 ```bash
-g++ -o student_grading_system student_grading_system.cpp
+g++ -std=c++17 student_grading_system.cpp -o student_grading_system
 ```
 
-### Run
+Run `./student_grading_system` on Linux or macOS, or `.\student_grading_system.exe` in Windows PowerShell.
 
-On Linux or macOS:
+## Check a grade by hand
 
-```bash
-./student_grading_system
-```
+1. Choose **3. Add Course**. Enter `Math`, then enter `2` for the number of marks.
+2. Set the maximum marks to `20` and `80`.
+3. Enter one student, `Ali`, with ID `1`. Give him `15` and `60`.
+4. Choose **5. Calculate Overall Grade**. The program prints **75.00%** for Math because (15 + 60) / (20 + 80) = 0.75.
+5. Choose **6** to exit. Records are kept in memory and disappear when the program closes.
 
-On Windows:
-
-```bash
-student_grading_system.exe
-```
+Use one word for each name. For a course with several assessments, enter the students through **Add Course**. The separate **Add Student** option accepts one mark per course.
 
 ## Program Output
-
 ### 1. Main Menu and Add Student
 
 ![Main Menu and Add Student](output_menu_and_add_student.png)
@@ -78,21 +31,8 @@ student_grading_system.exe
 
 ![Overall Student Grades](output_overall_grades.png)
 
-## Limitations
-
-- Student and course names must contain only one word.
-- Data is stored in memory and is lost when the program closes.
-- The Add Student function accepts one mark per course.
-- Courses containing multiple marks are better handled through the Add Course function.
-
-## Future Improvements
-
-- File-based data storage and retrieval
-- Additional grading methods
-- Improved user interface
-- Support for names containing spaces
-
 ## Author
+
 
 **Muhammad Usman Shah**
 
